@@ -1,0 +1,5 @@
+{
+  "name": "X-Flow Post Manager",
+  "description": "An efficient X (Twitter) post management tool. Generate drafts with AI, schedule by date, and post efficiently with a mobile-first design.",
+  "requestFramePermissions": []
+}
